@@ -8,6 +8,10 @@ This project demonstrates the deployment of a publicly accessible web applicatio
 
 The application server is hosted in a public subnet, while the RDS database is deployed in private subnets across two Availability Zones. The database is not publicly accessible and accepts connections only from the EC2 instance's security group.
 
+## Diagram 
+
+![](diag.png)
+
 ## 2. Business Scenario
 
 A company wants to host its web application on AWS. The application must be accessible to users over the internet, but customer information must be stored securely in a private database.
